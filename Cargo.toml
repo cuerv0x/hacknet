@@ -1,0 +1,9 @@
+[package]
+name = "hacknet"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+reqwest = { version = "0.11", features = ["blocking", "cookies"] }
+regex = "1"
+html-escape = "0.2"
